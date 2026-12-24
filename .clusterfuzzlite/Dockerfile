@@ -9,7 +9,7 @@
 # silently change the fuzzing toolchain (Scorecard Pinned-Dependencies).
 # Dependabot's docker ecosystem watches this directory and opens the
 # digest bumps.
-FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:9dfcd383d10d8491a48d579af13918ef7818cf92cefc22924fe021ec6d14f638
+FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:a581faf82bde01749602d9fb004b59e1e49bb0e07513b8855964cfaca6872c74
 
 COPY . $SRC/blittermib
 WORKDIR $SRC/blittermib
